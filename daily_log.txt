@@ -1,0 +1,35 @@
+[H[2J[3J[37m==================
+[37m[33mRuach API Explorer
+[37mMain Menu
+[37m==================
+[37m1. Get User
+2. Get Post
+3. Create Post
+4. Update Post
+5. Delete Post
+6. Exit
+[37mSelect an option: [37mEnter User ID: [H[2J[3J1
+[37mGetting user data
+[37m==================
+[37m[33mRuach API Explorer
+[37mMain Menu
+[37m==================
+[37m1. Get User
+2. Get Post
+3. Create Post
+4. Update Post
+5. Delete Post
+6. Exit
+[37mSelect an option: [37mEnter User ID: [H[2J[3J1
+[37mGetting user data
+[37m==================
+[37m[33mRuach API Explorer
+[37mMain Menu
+[37m==================
+[37m1. Get User
+2. Get Post
+3. Create Post
+4. Update Post
+5. Delete Post
+6. Exit
+[37mSelect an option: 

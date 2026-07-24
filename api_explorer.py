@@ -1,7 +1,8 @@
-from internal.cmd.cli.menu import main_menu, handle_choice
+from internal.cmd.cli.menu import main_menu, process_choice
 
 def main():
-    choice = main_menu()
-    handle_choice(choice)
+    while True:
+        choice = main_menu()
+        process_choice(choice)
 
 main()

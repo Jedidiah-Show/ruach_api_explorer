@@ -1,7 +1,7 @@
 from colorama import Fore
 
 def text(msg):
-    print(Fore.WHITE + msg)
+    print(Fore.WHITE + str(msg))
 
 def header(msg):
     heading = "Ruach API Explorer"
